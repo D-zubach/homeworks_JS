@@ -1,12 +1,10 @@
-let userPhone;
-
-console.log(userPhone);
-console.log(typeof userPhone);
-
-userPhone = "+123456789";
-
-console.log(userPhone);
-console.log(typeof userPhone);
-
-const userName = prompt("Як тебе звати?");
-console.log(userName);
+const programmer = {
+    name: "Дмитро",
+    age: 19,
+    city: "Szczecin",
+    specialization: "Frontend Developer",
+    programmingLanguages: ["JavaScript", "Python"],
+    skills: ["HTML", "CSS", "Git"],
+    isEmployed: false,
+    hobbies: ["Музика", "Кулінарія", "Комп'ютерні ігри"]
+};
